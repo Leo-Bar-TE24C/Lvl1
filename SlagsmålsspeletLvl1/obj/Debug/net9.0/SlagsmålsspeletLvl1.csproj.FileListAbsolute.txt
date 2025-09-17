@@ -1,0 +1,14 @@
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\bin\Debug\net9.0\SlagsmålsspeletLvl1.exe
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\bin\Debug\net9.0\SlagsmålsspeletLvl1.deps.json
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\bin\Debug\net9.0\SlagsmålsspeletLvl1.runtimeconfig.json
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\bin\Debug\net9.0\SlagsmålsspeletLvl1.dll
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\bin\Debug\net9.0\SlagsmålsspeletLvl1.pdb
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.AssemblyInfoInputs.cache
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.AssemblyInfo.cs
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.csproj.CoreCompileInputs.cache
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.dll
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\refint\SlagsmålsspeletLvl1.dll
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.pdb
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\SlagsmålsspeletLvl1.genruntimeconfig.cache
+C:\Users\leonardo.barajasrio\Documents\Programering1\Slagmålsspelet\Lvl1\SlagsmålsspeletLvl1\obj\Debug\net9.0\ref\SlagsmålsspeletLvl1.dll
